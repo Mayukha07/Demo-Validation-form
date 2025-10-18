@@ -1,0 +1,36 @@
+body {
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form-card {
+  max-width: 460px;
+  background: #ffffff;
+  border-radius: 15px;
+}
+
+input {
+  font-weight: 500;
+}
+
+button:hover {
+  transform: scale(1.03);
+  transition: all 0.2s ease;
+}
+
+.text-danger {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Success/Fail highlight */
+input.success {
+  border: 2px solid #28a745 !important;
+}
+input.error {
+  border: 2px solid #dc3545 !important;
+}
